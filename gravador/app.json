@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Gravador Clássico",
+    "slug": "gravador-classico",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "br.com.matheus.gravadorclassico"
+    },
+    "android": {
+      "package": "br.com.matheus.gravadorclassico",
+      "adaptiveIcon": {
+        "backgroundColor": "#D9D2C3"
+      }
+    },
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "O Gravador Clássico precisa acessar o microfone para registrar suas notas de voz.",
+          "recordAudioAndroid": true,
+          "enableBackgroundRecording": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
